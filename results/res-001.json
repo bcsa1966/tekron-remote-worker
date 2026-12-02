@@ -1,0 +1,93 @@
+{
+  "task_id": "res-001",
+  "kind": "grant_research",
+  "title": "DOE/NSF robotics grant scan",
+  "executed_at": "2026-12-02T19:04:58Z",
+  "runner": "github-actions",
+  "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/46947082186",
+  "status": "done",
+  "output": {
+    "keyword": "robotics",
+    "hit_count": 22,
+    "opportunities": [
+      {
+        "number": "EDA-B2S-2027",
+        "title": "FY 2027 Build to Scale Notice of Funding Opportunity",
+        "agency": "Economic Development Administration",
+        "status": "posted",
+        "open_date": "11/20/2026",
+        "close_date": "02/26/2027",
+        "url": "https://www.grants.gov/search-results-detail/364206"
+      },
+      {
+        "number": "27-501",
+        "title": "Foundational Research in Robotics (FRR)",
+        "agency": "U.S. National Science Foundation",
+        "status": "posted",
+        "open_date": "11/19/2026",
+        "close_date": "12/01/2076",
+        "url": "https://www.grants.gov/search-results-detail/364294"
+      },
+      {
+        "number": "DE-FOA-0003673",
+        "title": "Genesis Mission Graduate Fellowship Pilot",
+        "agency": "Office of Science",
+        "status": "posted",
+        "open_date": "10/08/2026",
+        "close_date": "01/12/2027",
+        "url": "https://www.grants.gov/search-results-detail/364033"
+      },
+      {
+        "number": "DE-FOA-0003665",
+        "title": "FY 2027 Continuation of Solicitation for the Office of Science Financial Assistance Program",
+        "agency": "Office of Science",
+        "status": "posted",
+        "open_date": "09/30/2026",
+        "close_date": "09/30/2027",
+        "url": "https://www.grants.gov/search-results-detail/363993"
+      },
+      {
+        "number": "26-525",
+        "title": "Expeditions in Computing (Expeditions)",
+        "agency": "U.S. National Science Foundation",
+        "status": "posted",
+        "open_date": "08/17/2026",
+        "close_date": "07/27/2027",
+        "url": "https://www.grants.gov/search-results-detail/363623"
+      },
+      {
+        "number": "RFA-OH-27-044",
+        "title": "NIOSH Robotics and Intelligent Mining Technology and Workplace Safety Research (U60)",
+        "agency": "Centers for Disease Control and Prevention - ERA",
+        "status": "forecasted",
+        "open_date": "07/22/2026",
+        "close_date": "",
+        "url": "https://www.grants.gov/search-results-detail/363292"
+      },
+      {
+        "number": "FA955026S0001",
+        "title": "Research Interests of the Air Force Office of Scientific Research",
+        "agency": "Air Force Office of Scientific Research",
+        "status": "posted",
+        "open_date": "06/04/2026",
+        "close_date": "",
+        "url": "https://www.grants.gov/search-results-detail/362681"
+      },
+      {
+        "number": "USDA-NIFA-TCRGP-011697",
+        "title": "Tribal Colleges Research Grants Program",
+        "agency": "National Institute of Food and Agriculture",
+        "status": "posted",
+        "open_date": "04/22/2026",
+        "close_date": "12/31/2026",
+        "url": "https://www.grants.gov/search-results-detail/362029"
+      }
+    ],
+    "note": "Public Grants.gov search result. Verify eligibility and deadlines on the official notice before applying."
+  },
+  "sources": [
+    "https://api.grants.gov/v1/api/search2",
+    "https://www.grants.gov"
+  ],
+  "approval_required": false
+}

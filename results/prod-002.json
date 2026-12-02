@@ -1,0 +1,38 @@
+{
+  "task_id": "prod-002",
+  "kind": "payhip_ops",
+  "title": "Payhip listing draft",
+  "executed_at": "2026-12-02T19:04:58Z",
+  "runner": "github-actions",
+  "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/46947082186",
+  "status": "done",
+  "output": {
+    "platform": "payhip",
+    "product": "freelancer-tax-estimator",
+    "title": "Freelancer Tax Estimator - Quarterly Set-Aside Planner",
+    "description": "A transparent quarterly tax set-aside estimator for freelancers. Enter income and deductible expenses, review the calculation, and plan your quarterly payment. This is an educational planning tool, not tax advice.",
+    "price_usd": 9.0,
+    "currency": "USD",
+    "tags": [
+      "freelance",
+      "taxes",
+      "spreadsheet",
+      "quarterly",
+      "finance"
+    ],
+    "deliverable": "freelancer-tax-estimator.zip",
+    "status": "draft",
+    "publish": false,
+    "approval_required": true,
+    "checklist": [
+      "Upload the product ZIP and confirm the download works.",
+      "Verify the price and refund policy in the Payhip dashboard.",
+      "Confirm the disclaimer is visible on the listing.",
+      "Obtain human approval before clicking publish."
+    ]
+  },
+  "sources": [
+    "https://payhip.com"
+  ],
+  "approval_required": true
+}

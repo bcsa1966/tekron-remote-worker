@@ -1,0 +1,66 @@
+{
+  "task_id": "proof-001",
+  "kind": "grant_research",
+  "title": "Remote execution proof - SBIR robotics scan",
+  "executed_at": "2026-12-02T19:04:58Z",
+  "runner": "github-actions",
+  "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/46947082186",
+  "status": "done",
+  "output": {
+    "keyword": "SBIR robotics",
+    "hit_count": 46,
+    "opportunities": [
+      {
+        "number": "PAR-27-040",
+        "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
+        "agency": "National Institutes of Health",
+        "status": "posted",
+        "open_date": "12/02/2026",
+        "close_date": "09/05/2029",
+        "url": "https://www.grants.gov/search-results-detail/362577"
+      },
+      {
+        "number": "EDA-B2S-2027",
+        "title": "FY 2027 Build to Scale Notice of Funding Opportunity",
+        "agency": "Economic Development Administration",
+        "status": "posted",
+        "open_date": "11/20/2026",
+        "close_date": "02/26/2027",
+        "url": "https://www.grants.gov/search-results-detail/364206"
+      },
+      {
+        "number": "27-501",
+        "title": "Foundational Research in Robotics (FRR)",
+        "agency": "U.S. National Science Foundation",
+        "status": "posted",
+        "open_date": "11/19/2026",
+        "close_date": "12/01/2076",
+        "url": "https://www.grants.gov/search-results-detail/364294"
+      },
+      {
+        "number": "DOW2027APEXACCELERATORCLOSED",
+        "title": "APEX Accelerator-Option Period for Existing Award Recipients",
+        "agency": "ACC-APG-Aberdeen Division A",
+        "status": "posted",
+        "open_date": "11/04/2026",
+        "close_date": "07/12/2027",
+        "url": "https://www.grants.gov/search-results-detail/364213"
+      },
+      {
+        "number": "DE-FOA-0003673",
+        "title": "Genesis Mission Graduate Fellowship Pilot",
+        "agency": "Office of Science",
+        "status": "posted",
+        "open_date": "10/08/2026",
+        "close_date": "01/12/2027",
+        "url": "https://www.grants.gov/search-results-detail/364033"
+      }
+    ],
+    "note": "Public Grants.gov search result. Verify eligibility and deadlines on the official notice before applying."
+  },
+  "sources": [
+    "https://api.grants.gov/v1/api/search2",
+    "https://www.grants.gov"
+  ],
+  "approval_required": false
+}

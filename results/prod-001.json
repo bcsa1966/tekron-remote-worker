@@ -1,0 +1,36 @@
+{
+  "task_id": "prod-001",
+  "kind": "content_production",
+  "title": "Freelancer tax estimator launch content",
+  "executed_at": "2026-12-02T19:04:58Z",
+  "runner": "github-actions",
+  "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/46947082186",
+  "status": "done",
+  "output": {
+    "product": "freelancer-tax-estimator",
+    "variants": [
+      {
+        "channel": "product page",
+        "headline": "Know your quarterly tax set-aside before the deadline",
+        "body": "The Freelancer Tax Estimator turns your quarterly income and deductible expenses into a clear set-aside target. Use it to plan cash flow, not as tax advice. Every calculation is transparent and runs in your browser."
+      },
+      {
+        "channel": "email",
+        "subject": "A calmer way to plan quarterly taxes",
+        "body": "Quarterly taxes are easier when the number is visible early. The estimator shows a suggested set-aside from the figures you enter, so you can adjust before the payment date instead of after it."
+      },
+      {
+        "channel": "social",
+        "body": "Freelance income is irregular. Your tax plan should not be. The Freelancer Tax Estimator gives you a transparent quarterly set-aside estimate in minutes. No income guarantees; results depend on your inputs."
+      }
+    ],
+    "compliance": [
+      "No income or savings guarantees.",
+      "Not tax, legal, or financial advice.",
+      "External publishing requires human approval."
+    ],
+    "publish": false
+  },
+  "sources": [],
+  "approval_required": true
+}

@@ -1,0 +1,84 @@
+{
+  "task_id": "camp-001",
+  "kind": "indiegogo_prep",
+  "title": "Indiegogo campaign preparation",
+  "executed_at": "2026-12-02T19:04:58Z",
+  "runner": "github-actions",
+  "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/46947082186",
+  "status": "done",
+  "output": {
+    "platform": "indiegogo",
+    "campaign": "Tekron Robotics",
+    "title": "Tekron Robotics - Practical Automation for Small Teams",
+    "tagline": "Affordable automation tools that help small teams do more with less.",
+    "story_sections": [
+      {
+        "heading": "The problem",
+        "body": "Small teams spend hours on repetitive research, reporting, and product operations. Enterprise automation is priced and scoped for large organizations."
+      },
+      {
+        "heading": "The approach",
+        "body": "Tekron builds focused, low-cost automation: research assistants, digital product workflows, and practical reporting tools. The goal is useful software that can be evaluated quickly."
+      },
+      {
+        "heading": "What backers receive",
+        "body": "Backer rewards are digital: early access, setup guides, and bundled product licenses. No physical shipping is promised in this draft."
+      },
+      {
+        "heading": "Use of funds",
+        "body": "Draft allocation: product development, testing, documentation, and platform fees. Final amounts require human review before launch."
+      }
+    ],
+    "rewards": [
+      {
+        "name": "Supporter",
+        "price_usd": 10,
+        "items": [
+          "Launch updates",
+          "Digital thank-you"
+        ]
+      },
+      {
+        "name": "Early Access",
+        "price_usd": 29,
+        "items": [
+          "Early product access",
+          "Setup guide"
+        ]
+      },
+      {
+        "name": "Team Bundle",
+        "price_usd": 99,
+        "items": [
+          "Three product licenses",
+          "Priority questions"
+        ]
+      }
+    ],
+    "budget_draft_usd": {
+      "product_development": 2500,
+      "testing_and_qa": 800,
+      "documentation": 500,
+      "platform_and_payment_fees": 700,
+      "contingency": 500
+    },
+    "timeline": [
+      "Campaign draft and reward review",
+      "Human approval and account verification",
+      "Campaign launch",
+      "Backer updates and delivery"
+    ],
+    "risks": [
+      "Campaign dates and reward costs are draft estimates.",
+      "No funds are collected until a human launches the campaign.",
+      "Delivery dates depend on final product readiness."
+    ],
+    "status": "draft",
+    "publish": false,
+    "approval_required": true
+  },
+  "sources": [
+    "https://www.indiegogo.com"
+  ],
+  "approval_required": true
+}
