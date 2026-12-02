@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01T00:00:00Z",
+  "tasks": [
+    {
+      "id": "res-001",
+      "kind": "grant_research",
+      "title": "DOE/NSF robotics grant scan",
+      "payload": {
+        "keyword": "robotics",
+        "rows": 8
+      }
+    },
+    {
+      "id": "res-002",
+      "kind": "resource_discovery",
+      "title": "Free revenue resource scan",
+      "payload": {
+        "subject": "free grants, marketplaces and freelance demand for Tekron Robotics and freelancer digital tools"
+      }
+    },
+    {
+      "id": "prod-001",
+      "kind": "content_production",
+      "title": "Freelancer tax estimator launch content",
+      "payload": {
+        "product": "freelancer-tax-estimator"
+      }
+    },
+    {
+      "id": "prod-002",
+      "kind": "payhip_ops",
+      "title": "Payhip listing draft",
+      "payload": {
+        "product": "freelancer-tax-estimator"
+      }
+    },
+    {
+      "id": "camp-001",
+      "kind": "indiegogo_prep",
+      "title": "Indiegogo campaign preparation",
+      "payload": {
+        "campaign": "Tekron Robotics"
+      }
+    }
+  ]
+}
