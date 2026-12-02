@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-02T19:00:00Z",
   "tasks": [
     {
       "id": "res-001",
@@ -17,6 +17,15 @@
       "title": "Free revenue resource scan",
       "payload": {
         "subject": "free grants, marketplaces and freelance demand for Tekron Robotics and freelancer digital tools"
+      }
+    },
+    {
+      "id": "proof-001",
+      "kind": "grant_research",
+      "title": "Remote execution proof - SBIR robotics scan",
+      "payload": {
+        "keyword": "SBIR robotics",
+        "rows": 5
       }
     },
     {
