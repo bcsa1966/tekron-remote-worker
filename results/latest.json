@@ -1,5 +1,124 @@
 {
-  "generated_at": "2026-12-08T17:02:11Z",
-  "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/48113306565",
-  "new_results": []
+  "generated_at": "2026-12-09T02:40:04Z",
+  "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/48214895322",
+  "new_results": [
+    {
+      "task_id": "discovery-2026-12-09",
+      "kind": "resource_discovery",
+      "title": "Daily free-resource discovery 2026-12-09",
+      "executed_at": "2026-12-09T02:40:04Z",
+      "runner": "github-actions",
+      "run_url": "https://github.com/bcsa1966/tekron-remote-worker/actions/runs/48214895322",
+      "status": "done",
+      "output": {
+        "subject": "free grants, marketplaces and freelance demand for Tekron Robotics and freelancer digital tools",
+        "resources": [
+          {
+            "name": "Grants.gov",
+            "url": "https://www.grants.gov",
+            "category": "grant discovery",
+            "cost": "free",
+            "use": "Search federal funding opportunities by keyword and status.",
+            "http_status": 200
+          },
+          {
+            "name": "SBIR.gov",
+            "url": "https://www.sbir.gov",
+            "category": "grant discovery",
+            "cost": "free",
+            "use": "Find SBIR/STTR topics and agency solicitation links.",
+            "http_status": 200
+          },
+          {
+            "name": "Payhip",
+            "url": "https://payhip.com",
+            "category": "digital product storefront",
+            "cost": "free plan; per-sale fee",
+            "use": "List and deliver digital downloads without a monthly fee.",
+            "http_status": 403
+          },
+          {
+            "name": "Gumroad",
+            "url": "https://gumroad.com",
+            "category": "digital product storefront",
+            "cost": "free to start; per-sale fee",
+            "use": "Alternative storefront for digital products and license keys.",
+            "http_status": 200
+          },
+          {
+            "name": "Indiegogo",
+            "url": "https://www.indiegogo.com",
+            "category": "crowdfunding",
+            "cost": "free to launch; platform fee applies",
+            "use": "Prepare a campaign draft; publishing requires human approval.",
+            "http_status": 403
+          },
+          {
+            "name": "Upwork",
+            "url": "https://www.upwork.com",
+            "category": "freelance demand",
+            "cost": "free profile; fees on earnings",
+            "use": "Validate demand for automation, research, and spreadsheet services.",
+            "http_status": 403
+          },
+          {
+            "name": "Fiverr",
+            "url": "https://www.fiverr.com",
+            "category": "freelance demand",
+            "cost": "free profile; fees on earnings",
+            "use": "Package small, fixed-scope digital services.",
+            "http_status": 403
+          },
+          {
+            "name": "GitHub Actions",
+            "url": "https://github.com/features/actions",
+            "category": "compute",
+            "cost": "free for public repositories",
+            "use": "Run this remote worker on a schedule at zero cost.",
+            "http_status": 206
+          },
+          {
+            "name": "Cloudflare Workers",
+            "url": "https://workers.cloudflare.com",
+            "category": "compute",
+            "cost": "free tier",
+            "use": "Optional low-latency scheduled endpoint when an account is available.",
+            "http_status": 200
+          },
+          {
+            "name": "Google Gemini API",
+            "url": "https://ai.google.dev",
+            "category": "model access",
+            "cost": "free tier with limits",
+            "use": "Optional drafting and summarization inside free quotas.",
+            "http_status": 206
+          },
+          {
+            "name": "Groq",
+            "url": "https://groq.com",
+            "category": "model access",
+            "cost": "free tier with limits",
+            "use": "Optional fallback model access inside free quotas.",
+            "http_status": 206
+          }
+        ],
+        "count": 11,
+        "note": "Free-tier terms can change. Verify current pricing before relying on a platform."
+      },
+      "sources": [
+        "https://www.grants.gov",
+        "https://www.sbir.gov",
+        "https://payhip.com",
+        "https://gumroad.com",
+        "https://www.indiegogo.com",
+        "https://www.upwork.com",
+        "https://www.fiverr.com",
+        "https://github.com/features/actions",
+        "https://workers.cloudflare.com",
+        "https://ai.google.dev",
+        "https://groq.com"
+      ],
+      "approval_required": false
+    }
+  ]
 }
